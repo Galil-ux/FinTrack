@@ -1,0 +1,2 @@
+# FinTrack
+A financial tracker
